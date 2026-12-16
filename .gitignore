@@ -1,0 +1,18 @@
+# Clinical data and results with patient identifiers
+data/*
+!data/README.md
+results*/
+*.csv
+*.parquet
+*.xls
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
